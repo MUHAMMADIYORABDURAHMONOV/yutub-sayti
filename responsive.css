@@ -1,0 +1,146 @@
+/* YOUTUBE WEB — Responsive Stylesheet */
+
+/* Laptop & Small Desktop (<= 1180px) */
+@media (max-width: 1180px) {
+  .watch-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .recommended-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+}
+
+/* Tablet (<= 900px) */
+@media (max-width: 900px) {
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.22s ease;
+    width: 240px;
+  }
+
+  .sidebar.mobile-open {
+    transform: translateX(0);
+  }
+
+  .sidebar.collapsed {
+    width: 240px;
+  }
+
+  .sidebar.collapsed .nav-label,
+  .sidebar.collapsed .sidebar-footer {
+    display: inline;
+  }
+
+  .main-content,
+  .main-content.expanded {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .topbar-center {
+    max-width: 380px;
+  }
+
+  #voiceSearchBtn {
+    display: none;
+  }
+}
+
+/* Mobile (Android / iPhone <= 640px) */
+@media (max-width: 640px) {
+  .topbar {
+    padding: 0 10px;
+    gap: 6px;
+  }
+
+  .brand-text {
+    font-size: 0.98rem;
+  }
+
+  .topbar-center {
+    max-width: none;
+  }
+
+  .search-box {
+    height: 36px;
+  }
+
+  .search-box input {
+    padding: 0 10px;
+    font-size: 0.85rem;
+  }
+
+  .search-submit {
+    padding: 0 12px;
+  }
+
+  .upload-cta-btn span:last-child {
+    display: none;
+  }
+
+  .upload-cta-btn {
+    padding: 7px 10px;
+  }
+
+  .auth-buttons .btn-outline {
+    display: none;
+  }
+
+  .auth-buttons .btn-primary {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  .dropdown-panel {
+    width: 290px;
+    right: -45px;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .watch-title {
+    font-size: 1.08rem;
+  }
+
+  .watch-action-buttons {
+    width: 100%;
+  }
+
+  .pill-btn {
+    padding: 7px 11px;
+    font-size: 0.82rem;
+  }
+
+  #volumeSlider {
+    width: 50px;
+  }
+
+  .shorts-container {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .shorts-stage {
+    width: 100%;
+    max-width: 380px;
+    height: 74vh;
+  }
+
+  .shorts-nav-controls {
+    flex-direction: row;
+  }
+
+  .form-two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .app-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
